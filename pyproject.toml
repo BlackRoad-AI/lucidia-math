@@ -53,7 +53,7 @@ dev = [
 ]
 viz = [
     "matplotlib>=3.7.0",
-    "plotly>=5.14.0",
+    "plotly>=6.7.0",
 ]
 
 [project.scripts]
